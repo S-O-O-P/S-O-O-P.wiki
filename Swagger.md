@@ -18,26 +18,26 @@
 
 # 관리자
 
-### 관리자 대시보드 로그인
+### ☑ 관리자 대시보드 로그인
 ![image](https://github.com/user-attachments/assets/398df021-d21c-4412-9150-e23a1d3e5cc1)
 
-### 대시보드
+### ☑ 대시보드
 ![image](https://github.com/user-attachments/assets/168282ed-5a99-450e-a910-eb9d24a4e5b0)
 
 
-### 링크비 회원 정보
+### ☑ 링크비 회원 정보
 ![image](https://github.com/user-attachments/assets/dd635fec-d28c-465d-8b84-f4b7608aaf06)
 
-### 얼리버드 공연/전시 정보
+### ☑ 얼리버드 공연/전시 정보
 ![image](https://github.com/user-attachments/assets/195c96e5-fb61-4b00-9580-be26e8948b77)
 
-### 허니팟 정보
+### ☑ 허니팟 정보
 ![image](https://github.com/user-attachments/assets/e03cd4c3-6dc1-49f3-81ba-4e0ef448136b)
 
 
-### 1:1 문의
+### ☑ 1:1 문의
 ![image](https://github.com/user-attachments/assets/441f37f6-d7b6-434c-9c9e-02a21eb9ca37)
 
-### 공지사항
+### ☑ 공지사항
 ![image](https://github.com/user-attachments/assets/0672d611-f62f-4431-bf52-7583dc706241)
 
