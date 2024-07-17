@@ -162,3 +162,7 @@
 - 이슈 관리자       : 윤해빈
 
 ### ⚙️ 개발 환경
+- IDE : IntelliJ / VSCODE / ANDROID STUDIO
+- 백엔드 : SpringBoot
+- 프론트엔드 : React 
+- 언어 : JAVA / JavaScript(JSX) / Dart
