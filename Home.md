@@ -163,6 +163,5 @@
 
 ### ⚙️ 개발 환경
 - IDE : IntelliJ / VSCODE / ANDROID STUDIO
-- 백엔드 : SpringBoot
-- 프론트엔드 : React 
+- 프레임워크 및 라이브러리 : SpringBoot, React, Spring security, Flutter 
 - 언어 : JAVA / JavaScript(JSX) / Dart
